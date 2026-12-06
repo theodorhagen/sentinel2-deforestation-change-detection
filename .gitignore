@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets - never commit
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# OS / editor
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+
+# Satellite data, LMDBs, model checkpoints, caches (several GB, not included)
+data/
+output/
+*.ckpt
+*.zip
+*.jp2
+*.mdb
+*.SAFE/
+src/ipl4eo_miniproject_2025/cache/
+src/ipl4eo_miniproject_2025/logs/**/checkpoints/
+
+# Course assignment sheet (course material, not redistributed)
+IPL4EO_miniproject.pdf
